@@ -1,0 +1,5 @@
+
+var e=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent),t=matchMedia(`(pointer: coarse)`).matches&&!matchMedia(`(pointer: fine)`).matches,n=typeof navigator.clipboard?.read==`function`,r=t=>`<kbd>${e?`⌘`:`Ctrl`}</kbd>+<kbd>${t}</kbd>`,i=`Long-press here, then "Paste"`,a=n?t?`Tap here to paste`:`Click here to paste`:t?i:`Click here then ${r(`V`)}`,o=n&&!t?`or ${r(`V`)}`:``,s=t?i:`Ready: press ${r(`V`)}`,c=`<a class="dofusbook-link" href="https://www.dofusbook.net/fr/" target="_blank" rel="noopener noreferrer">DofusBook<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5H3.5v9h9V10M9 3.5h3.5V7M12.5 3.5 7 9"/></svg></a>`;function l(e=``,n=!1){let i=t?`select all the text then "Copy"`:`${r(`A`)} then ${r(`C`)}`;return`<ol class="start-steps">
+          <li>Open your build on ${n?`DofusBook`:c}${e}.</li>
+          <li>Copy its whole page: ${i}.</li>${n?`<li>Close this window and paste it into the dotted area on the home page.</li>`:``}
+        </ol>`}export{l as a,s as i,a as n,o as r,n as t};

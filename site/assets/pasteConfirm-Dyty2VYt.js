@@ -1,0 +1,49 @@
+/*! DoPoutch (https://dopoutch.fr) - (c) Plantim. Code original : tous droits reserves, toute reutilisation est interdite. Bibliotheques tierces sous leurs propres licences. Dofus et ses elements sont la propriete d'Ankama ; DoPoutch n'est affilie ni a Ankama ni a DofusBook. */
+import{H as e,Rn as t,h as n,o as r}from"./spellCard-OqPfwzp1.js";import{s as i}from"./stats-EYCXBvNM.js";import{a}from"./pasteKeys-D6QhMnPe.js";import{i as o}from"./pasteImport-CXfyOxVw.js";import{m as s}from"./stuffBuilder-BCIS-ZQ2.js";import{o as c,s as l}from"./savedStuffs-6lmncqp6.js";import{n as u,r as d,t as f}from"./weaponElementPicker-F7yUUff8.js";var p=[`am`,`br`,`a1`,`ce`,`bo`],m=[`ch`,`ar`,`a2`,`ca`,`fa`],h=[`d1`,`d2`,`d3`,`d4`,`d5`,`d6`],g=[[[`pv`,`pv`,`PdV`],[`pp`,`pp`,`PP`],[`pa`,`pa`,`PA`],[`pm`,`pm`,`PM`],[`po`,`po`,`PO`]],[[`ii`,`initiative`,`Initiative`],[`cc`,`critique`,`Critique`],[`ic`,`invocation`,`PI`],[`so`,`soin`,`Soin`]]],_=[[`vi`,`pv`,`Vitalité`],[`sa`,`sagesse`,`Sagesse`],[`fo`,`terre`,`Force`],[`in`,`feu`,`Intelligence`],[`ch`,`eau`,`Chance`],[`ag`,`air`,`Agilité`]],v=[[[`fu`,`fuite`,`Fuite`],[`epa`,`esquivePA`,`Esq. PA`],[`epm`,`esquivePM`,`Esq. PM`],[`pd`,`pod`,`Pods`]],[[`ta`,`tacle`,`Tacle`],[`rpa`,`retraitPA`,`Ret. PA`],[`rpm`,`retraitPM`,`Ret. PM`]]],y=[[[`dnf`,`neutre`,`Do Neutre`],[`dtf`,`terre`,`Do Terre`],[`dff`,`feu`,`Do Feu`],[`def`,`eau`,`Do Eau`],[`daf`,`air`,`Do Air`],[`dmg`,`dommages`,`Dommages`]],[[`dc`,`dmgCritique`,`Do Critique`],[`dp`,`dmgPoussee`,`Do Poussée`],[`dw`,`dmgArme`,`% Do Armes`],[`ds`,`dmgSort`,`% Do Sorts`],[`dm`,`dmgMelee`,`% Do Mêlée`],[`dd`,`dmgDistance`,`% Do Dist`]]],b=[[[`rn`,`resNeutre`,`Ré Neutre`],[`rt`,`resTerre`,`Ré Terre`],[`rf`,`resFeu`,`Ré Feu`],[`re`,`resEau`,`Ré Eau`],[`ra`,`resAir`,`Ré Air`],[`rc`,`resCrit`,`Ré Critique`],[`rm`,`resMelee`,`% Ré Mêlée`],[`rw`,`resArme`,`% Ré Armes`]],[[`rnp`,`resNeutre`,`% Ré Neutre`],[`rtp`,`resTerre`,`% Ré Terre`],[`rfp`,`resFeu`,`% Ré Feu`],[`rep`,`resEau`,`% Ré Eau`],[`rap`,`resAir`,`% Ré Air`],[`rp`,`resPoussee`,`Ré Poussée`],[`rd`,`resDistance`,`% Ré Dist`]]];function x(a){document.querySelector(`.paste-confirm-overlay`)?.remove();let{stuff:x,missing:S,catalogue:C,link:w}=a,T=t(i(x)),E=Math.max(0,...x.items.map(e=>e.level??0)),D=e=>e<E?`Niveau lu : ${e}, mais tes objets demandent jusqu'au niveau ${E}. Vérifie le niveau du personnage.`:``,O=x.stuff.stuffCarac,k=(t,n)=>{let i=x.items.find(e=>e.id===x.stuff.stuffItem[t]),a=i&&C.items.get(i.official)?.icon;return i?`<span class="pc-slot" style="${n}" title="${r(i.name)}">${a?`<img src="${e(`ui/items/${a}.webp`)}" alt="${r(i.name)}">`:`<small>${r(i.name)}</small>`}${t===`ar`?`<span class="pc-bubble">${L()}</span>`:``}</span>`:`<span class="pc-slot empty" style="${n}"></span>`},A=e=>(T[e]??0).toLocaleString(`fr-FR`),j=([e,t,r])=>`<div class="pc-line${(T[e]??0)===0?` zero`:``}"><b>${A(e)}</b>${n(t)}<span>${r}</span></div>`,M=e=>`<div class="pc-cols">${e.map(e=>`<div>${e.map(j).join(``)}</div>`).join(``)}</div>`,N=e=>`<tr><td>${j(e)}</td><td class="pc-num">${O[`base_${e[0]}`]??0}</td><td class="pc-num">${O[`scroll_${e[0]}`]??0}</td></tr>`,P=x.items.find(e=>e.id===x.stuff.stuffItem.ar),F=x.stuff.weaponElements,I=!!F,L=()=>P?f(P.effects,F):``,R=()=>P?d(P.effects,F):``,z=()=>{let e=new Map([...g.flat(),..._,[`pu`,`puissance`,`Puissance`],...v.flat(),...y.flat(),...b.flat()].map(e=>[e[0],e])),t=(a.exos??[]).flatMap(({key:t,value:r})=>{let i=e.get(t);return i?[`<div class="pc-line"><b>${r.toLocaleString(`fr-FR`)}</b>${n(i[1])}<span>${i[2]}</span></div>`]:[]});if(!t.length)return``;let r=e=>`<div>${t.filter((t,n)=>n%2===e).join(``)}</div>`;return`<section class="pc-box pc-exos"><h2>Exo / Over des items</h2><div class="pc-cols">${r(0)}${r(1)}</div></section>`},B=document.createElement(`div`);B.className=`legal-overlay paste-confirm-overlay`,B.innerHTML=`<article class="legal-page paste-confirm" role="dialog" aria-label="Stuff importé">
+    <button class="legal-close" aria-label="Fermer">✕</button>
+    <header class="pc-head">${w?``:`<img class="pc-logo" src="${e(`ui/logo-dofusbook.png`)}" alt="DofusBook">`}<h1>Stuff importé</h1></header>
+    <div class="pc-body">
+      <div class="pc-side">
+        <section class="pc-box pc-main">${M(g)}</section>
+        <section class="pc-box"><table class="pc-carac"><thead><tr><th></th><th>Base</th><th>Parcho</th></tr></thead>
+          <tbody>${_.map(N).join(``)}<tr><td colspan="3">${j([`pu`,`puissance`,`Puissance`])}</td></tr></tbody></table></section>
+        <section class="pc-box">${M(v)}</section>
+      </div>
+      <div class="pc-center">
+        <div class="pc-center-head">
+          <label class="pc-level">Niveau <input class="pc-level-input" type="number" inputmode="numeric" min="1" max="200" step="1" value="${x.stuff.character_level}" aria-label="Niveau du personnage"></label>
+          <input class="pc-name" maxlength="60" value="${r(x.stuff.name)}" aria-label="Nom du stuff">
+        </div>
+        <div class="pc-equipment">
+          ${p.map((e,t)=>k(e,`grid-area: ${t+1} / 1`)).join(``)}
+          <div class="pc-avatar"><img src="${e(`ui/poutch-logo.png`)}" alt=""><small>Ta classe se choisit à l'étape suivante</small></div>
+          ${m.map((e,t)=>k(e,`grid-area: ${t+1} / 6`)).join(``)}
+          ${h.map((e,t)=>k(e,`grid-area: 6 / ${t+1}`)).join(``)}
+        </div>
+      </div>
+      <div class="pc-side">
+        <section class="pc-box">${M(y)}</section>
+        <section class="pc-box">${M(b)}</section>
+        ${z()}
+      </div>
+    </div>
+    ${R()?`<section class="pc-box pc-weapon"><b>Élément de l'arme · ${r(P.name)}</b><div class="pc-weapon-picker">${R()}</div>
+      <small>${w?``:I?`Élément lu sur DofusBook pour les dommages et le vol de vie. Le taux (100 % ou 10 %) et l'élément des soins n'y sont pas : vérifie-les.`:`Arme Neutre sur DofusBook. Si tu l'as changée d'élément en jeu, choisis-le ici.`}</small></section>`:``}
+    <p class="pc-missing pc-level-warning"${D(x.stuff.character_level)?``:` hidden`}>${D(x.stuff.character_level)}</p>
+    ${S.length?`<p class="pc-missing">Objets non reconnus, ignorés : ${S.map(r).join(`, `)}.</p>`:``}
+    ${w?.warnings.length?`<p class="pc-missing">${w.warnings.map(r).join(`<br>`)}</p>`:``}
+    ${w?``:`<p class="pc-hint">La forgemagie n'est pas lue : chaque objet a son meilleur jet, et les stats sont celles affichées par DofusBook.</p>`}
+    <footer class="pc-actions">
+      <span class="pc-saved" hidden></span>
+      <button class="pc-cancel">Annuler</button>
+      <button class="pc-save">Ajouter à mes stuffs</button>
+      <button class="primary pc-play">Jouer avec ce stuff</button>
+    </footer>
+  </article>`;let V=e=>B.querySelector(e),H=V(`.pc-level-input`),U=()=>{let e=Math.round(Number(H.value));return H.value.trim()&&Number.isFinite(e)?Math.min(200,Math.max(1,e)):x.stuff.character_level},W=()=>{let e=structuredClone(x);return e.stuff.name=V(`.pc-name`).value.trim()||x.stuff.name,w?e.stuff.character_level=U():o(e,U()),F?e.stuff.weaponElements=structuredClone(F):delete e.stuff.weaponElements,e},G=()=>{B.remove(),removeEventListener(`keydown`,K,!0)},K=e=>{e.key===`Escape`&&(e.stopPropagation(),G())};B.onclick=e=>{e.target===B&&G();let t=u(e.target,F);if(!t.handled)return;F=t.next,V(`.pc-weapon-picker`).innerHTML=R();let n=B.querySelector(`.pc-bubble`);n&&(n.innerHTML=L())},H.onchange=()=>{H.value=String(U());let e=V(`.pc-level-warning`);e.textContent=D(U()),e.hidden=!e.textContent},V(`.legal-close`).onclick=G,V(`.pc-cancel`).onclick=G,V(`.pc-play`).onclick=()=>{let e=W();G(),a.onPlay(e)};let q=V(`.pc-save`);q.onclick=()=>{let e=W();e.stuff.character_class=a.breed;let{choices:t}=s(C,e),n=c();n.unshift({id:`${Date.now()}`,savedAt:Date.now(),choices:t,...e.stuff.adjust?{adjust:{...e.stuff.adjust}}:{}});let r=V(`.pc-saved`);r.hidden=!1,l(n)?(r.textContent=`✓ « ${t.name} » ajouté à mes stuffs`,q.disabled=!0):r.textContent=`Sauvegarde impossible : le stockage du navigateur est indisponible.`},addEventListener(`keydown`,K,!0),document.body.append(B),V(`.pc-play`).focus()}function S(t,n=``){document.querySelector(`.paste-confirm-overlay`)?.remove();let i;try{i=t===`link`?new URL(n.trim()):void 0}catch{i=void 0}let o=i&&/(^|\.)(dofusbook\.net|d-bk\.net)$/.test(i.hostname)?i.href:void 0,[s,c]=t===`howto`?[`Comment importer ton stuff`,`DoPoutch lit la page de ton stuff DofusBook, copiée puis collée :`]:t===`link`?[`Ce n'est pas le lien qu'il faut coller`,`DoPoutch ne lit pas le lien de ton stuff : il lit le contenu de sa page. Recommence comme ceci :`]:[`Ce n'est pas un stuff DofusBook`,`Ce que tu as collé ne ressemble pas à la page d'un stuff DofusBook. Recommence comme ceci :`],l=document.createElement(`div`);l.className=`legal-overlay paste-confirm-overlay`,l.innerHTML=`<article class="legal-page paste-link-help" role="dialog" aria-label="${r(s)}">
+    <button class="legal-close" aria-label="Fermer">✕</button>
+    <h1>${r(s)}</h1>
+    <p>${r(c)}</p>
+    ${a(o?` (<a href="${r(o)}" target="_blank" rel="noopener noreferrer">ouvrir ce lien</a>)`:``,!0)}
+    <video class="paste-help-video" src="${e(`ui/aide-collage.mp4`)}" autoplay loop muted playsinline aria-label="Exemple : copier la page du stuff sur DofusBook, puis la coller sur DoPoutch"></video>
+    <footer class="pc-actions"><button class="primary pc-understood">Compris</button></footer>
+  </article>`;let u=()=>{l.remove(),removeEventListener(`keydown`,d,!0)},d=e=>{e.key===`Escape`&&(e.stopPropagation(),u())};l.onclick=e=>{e.target===l&&u()},l.querySelector(`.legal-close`).onclick=u,l.querySelector(`.pc-understood`).onclick=u,addEventListener(`keydown`,d,!0),document.body.append(l),l.querySelector(`.pc-understood`).focus()}export{x as showPasteConfirm,S as showPasteHelp};

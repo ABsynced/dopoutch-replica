@@ -1,0 +1,2 @@
+/*! DoPoutch (https://dopoutch.fr) - (c) Plantim. Code original : tous droits reserves, toute reutilisation est interdite. Bibliotheques tierces sous leurs propres licences. Dofus et ses elements sont la propriete d'Ankama ; DoPoutch n'est affilie ni a Ankama ni a DofusBook. */
+export{t as ADJUST_VERSION,n as FREE_EXOS,r as baseLife,i as characteristicSources,a as characteristicsInitiative,o as cleanFreeExos,s as computeStats,c as derivedStats,l as equippedSpellSources,u as equippedSpells,d as hasPastedForge,f as initiative}from"./stats-EYCXBvNM.js";

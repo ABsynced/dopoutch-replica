@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missing from DoPoutch</title>
+<style>
+:root{--bg:#1b1a17;--panel:#262420;--line:#3a372f;--text:#ece6d8;--soft:#a89f8c;--gold:#e0a84a;--done:#7fae6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,"Segoe UI",sans-serif}
+header,main{max-width:1080px;margin:auto;padding:0 20px}header{padding-top:28px}
+h1{font-size:28px;margin:0 0 4px}p{margin:0;color:var(--soft)}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:16px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--done);width:0}
+nav{position:sticky;top:0;background:var(--bg);max-width:1080px;margin:14px auto 0;padding:10px 20px;border-bottom:1px solid var(--line);z-index:2}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button{font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 11px;cursor:pointer}
+button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#201a0e;font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+input[type=search]{flex:1 1 220px;font:inherit;padding:8px 10px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px}
+label{display:flex;gap:7px;align-items:center;font-size:14px}input[type=checkbox]{width:18px;height:18px;accent-color:var(--done)}
+h2{font-size:19px;margin:26px 0 2px}h2 span{color:var(--soft);font-weight:400;font-size:15px}
+.why{font-size:14px;margin-bottom:10px}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:24px minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--line)}
+li.ok{opacity:.5}li.ok b{text-decoration:line-through}
+b{font-weight:600;overflow-wrap:anywhere}small{display:block;color:var(--soft);font-size:13px}
+.use{display:flex;flex-wrap:wrap;gap:6px 14px}.use div{display:flex;gap:8px;align-items:center;font-size:14px;line-height:1.25}
+.use img{width:36px;height:36px;object-fit:contain;border-radius:5px;background:#0003}
+.none{color:var(--soft);font-size:14px}#empty{padding:40px 0}
+@media(max-width:640px){li{grid-template-columns:24px 1fr}.use,.none{grid-column:2}nav{position:static}}
+</style></head><body>
+<header><h1>Missing from DoPoutch</h1><p id="sum"></p><div class="bar"><i id="fill"></i></div><p id="prog"></p></header>
+<nav><div class="tabs" id="tabs"></div><div class="tools"><input type="search" id="q" placeholder="Search a file, spell or monster" aria-label="Search">
+<label><input type="checkbox" id="hide">Hide checked</label><label><input type="checkbox" id="used">Only used by a spell or monster</label><button id="clear">Uncheck all</button></div></nav>
+<main id="list"></main>
+<script>
+const DATA=/*DATA*/[];
+const WHY={"Spell effects":"The spell still works, but this animation doesn't appear.","Spell sounds":"The spell plays without this sound.","Attack sounds":"The attack gesture is silent.","Monster sounds":"This action of the monster is silent.","Transformation sounds":"This action is silent while transformed.","Other sounds":"","Small images":"An empty space or a broken picture appears instead.","Site helper files":"Written by the site's author, so they were never part of Dofus.","Unused effect pictures":"Safe to ignore: nothing in your copy asks for them.","Unused map pictures":"Safe to ignore: you can't choose these maps in the game."};
+const ORDER=Object.keys(WHY),KEY="dopoutch-missing";let done=new Set,tab="All";
+try{done=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...done]))}catch{}};
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const id=r=>r.g+"/"+r.n,groups=ORDER.filter(g=>DATA.some(r=>r.g===g));
+$("sum").textContent=`${DATA.reduce((n,r)=>n+r.f.length,0)} files aren't in Dofus. Only ${DATA.filter(r=>r.u.length).length} are used by a spell or monster in your data. Tick a row once you've checked it, and click again to untick.`;
+for(const g of["All",...groups]){const b=el("button","",`${g} (${g==="All"?DATA.length:DATA.filter(r=>r.g===g).length})`);b.onclick=()=>{tab=g;draw()};b.dataset.g=g;$("tabs").append(b)}
+function progress(){const n=DATA.filter(r=>done.has(id(r))).length;$("fill").style.width=100*n/DATA.length+"%";$("prog").textContent=`${n} of ${DATA.length} checked`}
+function draw(){progress();for(const b of $("tabs").children)b.setAttribute("aria-pressed",b.dataset.g===tab);
+const q=$("q").value.trim().toLowerCase(),L=$("list");L.textContent="";
+for(const g of groups){if(tab!=="All"&&tab!==g)continue;
+const rows=DATA.filter(r=>r.g===g&&!($("hide").checked&&done.has(id(r)))&&!($("used").checked&&!r.u.length)&&(!q||(r.n+" "+r.w+" "+r.f.join(" ")+" "+r.u.map(u=>u[0]+" "+u[1]).join(" ")).toLowerCase().includes(q)));
+if(!rows.length)continue;const h=el("h2","",g+" ");h.append(el("span","",rows.length));L.append(h);if(WHY[g])L.append(el("p","why",WHY[g]));
+const ul=el("ul");for(const r of rows){const li=el("li",done.has(id(r))?"ok":""),c=el("input");c.type="checkbox";c.checked=done.has(id(r));c.setAttribute("aria-label","Checked: "+r.n);
+c.onchange=()=>{c.checked?done.add(id(r)):done.delete(id(r));save();li.className=c.checked?"ok":"";progress()};
+const m=el("div");m.append(el("b","",r.n),el("small","",r.w+(r.f.length>1?`, ${r.f.length} files`:"")));m.title=r.f.join("\n");li.append(c,m);
+if(r.u.length){const u=el("div","use");for(const[a,b,i]of r.u){const d=el("div");if(i){const p=el("img");p.src=i;p.alt="";d.append(p)}const t=el("span","",a);if(b)t.append(el("small","",b));d.append(t);u.append(d)}li.append(u)}
+else li.append(el("span","none",/sound|voice|footstep|visual|icon/.test(r.w)&&!/general|transformation/.test(r.w)?"No spell or monster in your data uses it":""));ul.append(li)}L.append(ul)}
+if(!L.children.length)L.append(el("p","","Nothing matches. Clear the search or the filters."));if(L.firstChild.tagName==="P")L.firstChild.id="empty"}
+$("q").oninput=$("hide").onchange=$("used").onchange=draw;$("clear").onclick=()=>{done.clear();save();draw()};draw();
+</script></body></html>

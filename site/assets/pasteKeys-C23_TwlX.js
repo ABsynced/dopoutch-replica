@@ -1,0 +1,5 @@
+
+var e=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent),t=matchMedia(`(pointer: coarse)`).matches&&!matchMedia(`(pointer: fine)`).matches,n=typeof navigator.clipboard?.read==`function`,r=t=>`<kbd>${e?`⌘`:`Ctrl`}</kbd>+<kbd>${t}</kbd>`,i=`Mantén pulsado aquí y luego «Pegar»`,a=n?t?`Toca aquí para pegar`:`Haz clic aquí para pegar`:t?i:`Haz clic aquí y luego ${r(`V`)}`,o=n&&!t?`o ${r(`V`)}`:``,s=t?i:`Listo: pulsa ${r(`V`)}`,c=`<a class="dofusbook-link" href="https://www.dofusbook.net/fr/" target="_blank" rel="noopener noreferrer">DofusBook<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5H3.5v9h9V10M9 3.5h3.5V7M12.5 3.5 7 9"/></svg></a>`;function l(e=``,n=!1){let i=t?`selecciona todo el texto y luego «Copiar»`:`${r(`A`)} y luego ${r(`C`)}`;return`<ol class="start-steps">
+          <li>Abre tu equipo en ${n?`DofusBook`:c}${e}.</li>
+          <li>Copia toda su página: ${i}.</li>${n?`<li>Cierra esta ventana y pégala en la zona punteada de la página de inicio.</li>`:``}
+        </ol>`}export{l as a,s as i,a as n,o as r,n as t};

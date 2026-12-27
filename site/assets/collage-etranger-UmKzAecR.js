@@ -1,0 +1,2 @@
+/*! DoPoutch (https://dopoutch.fr) - (c) Plantim. Code original : tous droits reserves, toute reutilisation est interdite. Bibliotheques tierces sous leurs propres licences. Dofus et ses elements sont la propriete d'Ankama ; DoPoutch n'est affilie ni a Ankama ni a DofusBook. */
+export{o as PASTED_STATS,t as langueCollage,n as nomsDuSite,r as parsePastedPage,s as pastedItems,c as setLevelKeepingStats,i as stuffFromPaste,a as texteFrancais}from"./collage-etranger-1HfxVa3u.js";

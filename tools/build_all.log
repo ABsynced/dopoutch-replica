@@ -1,0 +1,1261 @@
+2325 images written, 875 not found
+{'ui/itemTypes': 21, 'ui/faces': 637, 'ui/spells/2x': 28, 'ui/categories': 15, 'ui/client': 24, 'ui/sprites': 39, 'ui/portraits': 81, 'ui/icons': 6, 'ui/spells/1x': 13, 'ui': 10, 'ui/states': 1}
+== class 1
+1-1-combat done, 40 animations so far
+1-1-static done, 40 animations so far
+1-combat done, 86 animations so far
+1-combat-armes done, 112 animations so far
+1-movement done, 116 animations so far
+1-static done, 122 animations so far
+122 animations, 1585 parts, 10 textures, 70 empty slots, 179 body parts
+== class 2
+1-2-combat done, 47 animations so far
+1-2-static done, 47 animations so far
+1-combat done, 93 animations so far
+1-combat-armes done, 119 animations so far
+1-movement done, 123 animations so far
+1-static done, 129 animations so far
+129 animations, 1668 parts, 10 textures, 85 empty slots, 184 body parts
+== class 3
+1-3-combat done, 28 animations so far
+1-3-static done, 28 animations so far
+1-combat done, 74 animations so far
+1-combat-armes done, 100 animations so far
+1-movement done, 104 animations so far
+1-static done, 110 animations so far
+110 animations, 1420 parts, 10 textures, 76 empty slots, 176 body parts
+== class 4
+1-4-combat done, 44 animations so far
+1-4-static done, 44 animations so far
+1-combat done, 90 animations so far
+1-combat-armes done, 116 animations so far
+1-movement done, 120 animations so far
+1-static done, 126 animations so far
+126 animations, 1866 parts, 10 textures, 70 empty slots, 193 body parts
+== class 7
+1-7-combat done, 25 animations so far
+1-7-static done, 25 animations so far
+1-combat done, 71 animations so far
+1-combat-armes done, 97 animations so far
+1-movement done, 101 animations so far
+1-static done, 107 animations so far
+107 animations, 1226 parts, 10 textures, 67 empty slots, 187 body parts
+== class 9
+1-9-combat done, 64 animations so far
+1-9-static done, 64 animations so far
+1-combat done, 110 animations so far
+1-combat-armes done, 136 animations so far
+1-movement done, 140 animations so far
+1-static done, 146 animations so far
+146 animations, 1718 parts, 10 textures, 59 empty slots, 196 body parts
+== class 10
+1-10-combat done, 24 animations so far
+1-10-static done, 24 animations so far
+1-combat done, 69 animations so far
+1-combat-armes done, 95 animations so far
+1-movement done, 99 animations so far
+1-static done, 105 animations so far
+105 animations, 1956 parts, 10 textures, 72 empty slots, 179 body parts
+== class 11
+1-11-combat done, 37 animations so far
+1-11-static done, 37 animations so far
+1-combat done, 83 animations so far
+1-combat-armes done, 109 animations so far
+1-movement done, 113 animations so far
+1-static done, 119 animations so far
+119 animations, 1971 parts, 10 textures, 83 empty slots, 183 body parts
+== class 12
+1-12-combat done, 58 animations so far
+1-12-static done, 58 animations so far
+1-combat done, 104 animations so far
+1-combat-armes done, 130 animations so far
+1-movement done, 134 animations so far
+1-static done, 140 animations so far
+140 animations, 1627 parts, 10 textures, 82 empty slots, 215 body parts
+== class 14
+1-14-combat done, 30 animations so far
+1-14-static done, 30 animations so far
+1-combat done, 76 animations so far
+1-combat-armes done, 102 animations so far
+1-movement done, 106 animations so far
+1-static done, 112 animations so far
+112 animations, 1248 parts, 10 textures, 71 empty slots, 191 body parts
+== class 15
+1-15-combat done, 43 animations so far
+1-15-static done, 43 animations so far
+1-combat done, 89 animations so far
+1-combat-armes done, 115 animations so far
+1-movement done, 119 animations so far
+1-static done, 125 animations so far
+125 animations, 1764 parts, 10 textures, 108 empty slots, 211 body parts
+== class 16
+1-16-combat done, 32 animations so far
+1-16-static done, 32 animations so far
+1-combat done, 78 animations so far
+1-combat-armes done, 104 animations so far
+1-movement done, 108 animations so far
+1-static done, 114 animations so far
+114 animations, 1474 parts, 10 textures, 72 empty slots, 189 body parts
+== class 17
+1-17-combat done, 54 animations so far
+1-17-static done, 54 animations so far
+1-combat done, 100 animations so far
+1-combat-armes done, 126 animations so far
+1-movement done, 130 animations so far
+1-static done, 136 animations so far
+136 animations, 1991 parts, 10 textures, 73 empty slots, 175 body parts
+== class 18
+1-18-combat done, 50 animations so far
+1-18-static done, 50 animations so far
+1-combat done, 96 animations so far
+1-combat-armes done, 122 animations so far
+1-movement done, 126 animations so far
+1-static done, 132 animations so far
+132 animations, 1510 parts, 10 textures, 106 empty slots, 191 body parts
+== class 20
+1-20-combat done, 30 animations so far
+1-20-static done, 30 animations so far
+1-combat done, 76 animations so far
+1-combat-armes done, 102 animations so far
+1-movement done, 106 animations so far
+1-static done, 112 animations so far
+112 animations, 1210 parts, 10 textures, 61 empty slots, 189 body parts
+== effects 1137
+39 written
+911 written
+914 written
+974 no source bundle
+1017 written
+1231 written
+1642 written
+1880 written
+1881 written
+1883 written
+1885 written
+3227 written
+3536 written
+3549 written
+3882 written
+3884 written
+3886 written
+3888 written
+3890 written
+3892 written
+3900 no source bundle
+4073 written
+4232 written
+4249 written
+4406 written
+4415 written
+4418 written
+4420 written
+4423 written
+4426 written
+4427 written
+4429 written
+4458 written
+4459 written
+4460 written
+4461 written
+4572 written
+4579 written
+4612 written
+4697 written
+4698 written
+4699 written
+4742 written
+4744 written
+4756 written
+4758 written
+4762 written
+4768 written
+4835 written
+5051 written
+5504 written
+6027 written
+6308 written
+6751 written
+6754 written
+6755 written
+6756 written
+7076 written
+7078 written
+7079 written
+7082 written
+7098 written
+7099 written
+7101 written
+7131 written
+7132 written
+7133 written
+7134 written
+7135 written
+7136 written
+7140 written
+7141 written
+7142 written
+7143 written
+7144 written
+7145 written
+7146 written
+7147 written
+7148 written
+7149 written
+7150 written
+7151 written
+7152 written
+7153 written
+7160 written
+7161 written
+7162 written
+7245 written
+7246 written
+7258 written
+7276 written
+7277 written
+7278 written
+7279 written
+7280 written
+7281 written
+7282 written
+7284 written
+7286 written
+7290 written
+7321 written
+7388 written
+7389 written
+7390 written
+7394 written
+7395 written
+7401 written
+7402 written
+7404 written
+7405 written
+7407 written
+7410 written
+7412 written
+7413 written
+7416 written
+7417 written
+7419 written
+7420 written
+7423 written
+7462 written
+7541 written
+7564 written
+7587 written
+7589 written
+7590 written
+7591 written
+7592 written
+7593 written
+7594 written
+7602 written
+7603 written
+7686 written
+7687 written
+7688 written
+7689 written
+7690 written
+7691 written
+7692 written
+7696 written
+7697 written
+7699 written
+7700 written
+7704 written
+7705 written
+7707 written
+7708 written
+7709 written
+7710 written
+7711 written
+7713 written
+7714 written
+7715 written
+7716 written
+7717 written
+7718 written
+7744 written
+7745 written
+7746 written
+7747 written
+7772 written
+7774 written
+7775 written
+7782 written
+7785 written
+7786 written
+7787 written
+7788 written
+7789 written
+7790 written
+7791 written
+7792 written
+7794 written
+7795 written
+7796 written
+7797 written
+7798 written
+7800 written
+7801 written
+7802 written
+7804 written
+7805 written
+7806 written
+7807 written
+7808 written
+7809 written
+7810 written
+7811 written
+7812 written
+7813 written
+7814 written
+7815 written
+7816 written
+7817 written
+7818 written
+7819 written
+7824 written
+7853 written
+7854 written
+7855 written
+7856 written
+7857 written
+7858 written
+7859 written
+7860 written
+7861 written
+7862 written
+7864 written
+7865 written
+7866 written
+7867 written
+7868 written
+7869 written
+7870 written
+7871 written
+7872 written
+7873 written
+7874 written
+7875 written
+7876 written
+7877 written
+7878 written
+7879 written
+7880 written
+7881 written
+7882 written
+7883 written
+7884 written
+7885 written
+7886 written
+7887 written
+7888 written
+7889 written
+7890 written
+7891 written
+7892 written
+7893 written
+7894 written
+7895 written
+7896 written
+7897 written
+7898 written
+7899 written
+7900 written
+7901 written
+7907 written
+7908 written
+7911 written
+7912 written
+7913 written
+7914 written
+7915 written
+7916 written
+7917 written
+7918 written
+7919 written
+7920 written
+7921 written
+7923 written
+7925 written
+7928 written
+7931 written
+7932 written
+7935 written
+7936 written
+7938 written
+7939 written
+7940 written
+7944 written
+7945 written
+7953 written
+7958 written
+7962 written
+7968 written
+7969 written
+7970 written
+7971 written
+7972 written
+7973 written
+7974 written
+7975 written
+7976 written
+7977 written
+7978 written
+7979 written
+7980 written
+7981 written
+7982 written
+7983 written
+7984 written
+7985 written
+7986 written
+7987 written
+7988 written
+7989 written
+7990 written
+7991 written
+7992 written
+7993 written
+7994 written
+7995 written
+7996 written
+7997 written
+7998 written
+7999 written
+8000 written
+8001 written
+8002 written
+8003 written
+8004 written
+8005 written
+8006 written
+8007 written
+8078 written
+8089 written
+8090 written
+8091 written
+8092 written
+8093 written
+8094 written
+8101 written
+8103 written
+8104 written
+8106 written
+8107 written
+8108 written
+8109 written
+8110 written
+8111 written
+8112 written
+8117 written
+8118 written
+8125 written
+8126 written
+8129 written
+8130 written
+8131 written
+8132 written
+8154 written
+8155 written
+8156 written
+8157 written
+8158 written
+8159 written
+8162 written
+8163 written
+8164 written
+8165 written
+8166 written
+8167 written
+8169 written
+8170 written
+8171 written
+8172 written
+8173 written
+8174 written
+8179 written
+8183 written
+8184 written
+8185 written
+8188 written
+8189 written
+8190 written
+8191 written
+8193 written
+8194 written
+8195 written
+8196 written
+8197 written
+8201 written
+8202 written
+8203 written
+8204 written
+8206 written
+8207 written
+8208 written
+8209 written
+8210 written
+8211 written
+8212 written
+8213 written
+8214 written
+8215 written
+8216 written
+8217 written
+8219 written
+8220 written
+8221 written
+8222 written
+8223 written
+8224 written
+8225 written
+8226 written
+8227 written
+8228 written
+8229 written
+8230 written
+8231 written
+8232 written
+8233 written
+8234 written
+8235 written
+8236 written
+8237 written
+8238 written
+8239 written
+8240 written
+8241 written
+8242 written
+8243 written
+8244 written
+8245 written
+8246 written
+8247 written
+8248 written
+8249 written
+8250 written
+8251 written
+8252 written
+8254 written
+8256 written
+8258 written
+8259 written
+8260 written
+8261 written
+8264 written
+8265 written
+8268 written
+8269 written
+8278 written
+8281 written
+8282 written
+8285 written
+8286 written
+8287 written
+8288 written
+8289 written
+8292 written
+8301 written
+8302 written
+8304 written
+8308 written
+8313 written
+8314 written
+8315 written
+8316 written
+8317 written
+8318 written
+8319 written
+8320 written
+8321 written
+8322 written
+8333 written
+8334 written
+8335 written
+8336 written
+8338 written
+8339 written
+8343 written
+8344 written
+8345 written
+8346 written
+8347 written
+8349 written
+8350 written
+8351 written
+8352 written
+8353 written
+8354 written
+8355 written
+8356 written
+8357 written
+8358 written
+8359 written
+8360 written
+8361 written
+8362 written
+8363 written
+8364 written
+8365 written
+8366 written
+8367 written
+8368 written
+8369 written
+8370 written
+8371 written
+8372 written
+8373 written
+8374 written
+8375 written
+8377 written
+8379 written
+8380 written
+8383 written
+8384 written
+8385 written
+8386 written
+8387 written
+8388 written
+8390 written
+8391 written
+8392 written
+8393 written
+8394 written
+8395 written
+8396 written
+8397 written
+8398 written
+8399 written
+8400 written
+8401 written
+8402 written
+8403 written
+8404 written
+8405 written
+8406 written
+8407 written
+8408 written
+8409 written
+8410 written
+8411 written
+8412 written
+8413 written
+8414 written
+8415 written
+8416 written
+8417 written
+8418 written
+8420 written
+8421 written
+8422 written
+8423 written
+8424 written
+8425 written
+8426 written
+8427 written
+8428 written
+8429 written
+8430 written
+8431 written
+8432 written
+8433 written
+8434 written
+8435 written
+8436 written
+8437 written
+8438 written
+8439 written
+8440 written
+8441 written
+8442 written
+8443 written
+8444 written
+8445 written
+8446 written
+8447 written
+8448 written
+8449 written
+8450 written
+8451 written
+8452 written
+8453 written
+8454 written
+8455 written
+8456 written
+8457 written
+8458 written
+8459 written
+8460 written
+8461 written
+8462 written
+8463 written
+8464 written
+8465 written
+8466 written
+8467 written
+8468 written
+8469 written
+8470 written
+8471 written
+8472 written
+8473 written
+8474 written
+8475 written
+8476 written
+8480 written
+8481 written
+8482 written
+8483 written
+8484 written
+8485 written
+8486 written
+8488 written
+8489 written
+8490 written
+8491 written
+8492 written
+8493 written
+8496 written
+8497 written
+8498 written
+8499 written
+8502 written
+8503 written
+8504 written
+8505 written
+8506 written
+8511 written
+8513 written
+8514 written
+8515 written
+8516 written
+8517 written
+8520 written
+8521 written
+8522 written
+8523 written
+8524 written
+8525 written
+8526 written
+8528 written
+8529 written
+8530 written
+8531 written
+8532 written
+8533 written
+8534 written
+8535 written
+8536 written
+8537 written
+8538 written
+8539 written
+8541 written
+8542 written
+8543 written
+8544 written
+8545 written
+8546 written
+8547 written
+8548 written
+8549 written
+8550 written
+8551 written
+8552 written
+8553 written
+8555 written
+8556 written
+8557 written
+8558 written
+8559 written
+8560 written
+8561 written
+8562 written
+8563 written
+8564 written
+8565 written
+8566 written
+8567 written
+8568 written
+8569 written
+8570 written
+8571 written
+8572 written
+8573 written
+8574 written
+8575 written
+8576 written
+8577 written
+8578 written
+8579 written
+8580 written
+8581 written
+8582 written
+8583 written
+8584 written
+8585 written
+8586 written
+8587 written
+8588 written
+8589 written
+8590 written
+8591 written
+8592 written
+8593 written
+8594 written
+8595 written
+8596 written
+8597 written
+8598 written
+8599 written
+8600 written
+8601 written
+8602 written
+8603 written
+8604 written
+8605 written
+8606 written
+8607 written
+8608 written
+8658 written
+8659 written
+8662 written
+8663 written
+8670 written
+8671 written
+8674 written
+8675 written
+8679 written
+8690 written
+8692 written
+8696 written
+8697 written
+8702 written
+8703 written
+8708 written
+8709 written
+8719 written
+8720 written
+8721 written
+8722 written
+8723 written
+8724 written
+8726 written
+8727 written
+8728 written
+8729 written
+8730 written
+8731 written
+8732 written
+8733 written
+8734 written
+8735 written
+8736 written
+8737 written
+8738 written
+8739 written
+8741 written
+8747 written
+8748 written
+8751 written
+8752 written
+8755 written
+8756 written
+8757 written
+8758 written
+8760 written
+8761 written
+8762 written
+8763 written
+8764 written
+8766 written
+8767 written
+8768 written
+8769 written
+8770 written
+8771 written
+8772 written
+8773 written
+8774 written
+8775 written
+8776 written
+8777 written
+8779 written
+8780 written
+8781 written
+8782 written
+8783 written
+8787 written
+8790 written
+8791 written
+8792 written
+8793 written
+8794 written
+8795 written
+8796 written
+8797 written
+8798 written
+8799 written
+8800 written
+8801 written
+8802 written
+8803 written
+8804 written
+8805 written
+8806 written
+8807 written
+8808 written
+8809 written
+8810 written
+8811 written
+8812 written
+8813 written
+8814 written
+8815 written
+8816 written
+8817 written
+8818 written
+8819 written
+8820 written
+8821 written
+8822 written
+8823 written
+8824 written
+8825 written
+8826 written
+8827 written
+8828 written
+8829 written
+8840 written
+8841 written
+8842 written
+8843 written
+8844 written
+8845 written
+8846 written
+8847 written
+8848 written
+8849 written
+8850 written
+8851 written
+8855 written
+8856 written
+8859 written
+8860 written
+8861 written
+8862 written
+8863 written
+8864 written
+8865 written
+8866 written
+8867 written
+8868 written
+8869 written
+8870 written
+8871 written
+8872 written
+8873 written
+8874 written
+8875 written
+8877 written
+8878 written
+8879 written
+8880 written
+8881 written
+8883 written
+8885 written
+8887 written
+8888 written
+8889 written
+8890 written
+8891 written
+8892 written
+8893 written
+8895 written
+8896 written
+8897 written
+8898 written
+8899 written
+8900 written
+8901 written
+8902 written
+8903 written
+8904 written
+8906 written
+8907 written
+8908 written
+8909 written
+8910 written
+8911 written
+8912 written
+8913 written
+8914 written
+8915 written
+8916 written
+8917 written
+8918 written
+8919 written
+8920 written
+8921 written
+8922 written
+8923 written
+8924 written
+8925 written
+8926 written
+8927 written
+8928 written
+8931 written
+8932 written
+8933 written
+8934 written
+8935 written
+8936 written
+8937 written
+8938 written
+8939 written
+8940 written
+8941 written
+8942 written
+8943 written
+8944 written
+8945 written
+8946 written
+8947 written
+8948 written
+8949 written
+8950 written
+8951 written
+8952 written
+8953 written
+8955 written
+8957 written
+8959 written
+8960 written
+8961 written
+8962 written
+8964 written
+8965 written
+8966 written
+8969 written
+8970 written
+8971 written
+8972 written
+8973 written
+8978 written
+8994 written
+8996 written
+9000 written
+9001 written
+9003 written
+9004 written
+9005 written
+9006 written
+9010 written
+9012 written
+9013 written
+9014 written
+9015 written
+9016 written
+9017 written
+9018 written
+9019 written
+9020 written
+9021 written
+9022 written
+9023 written
+9024 written
+9026 written
+9028 written
+9029 written
+9106 written
+9107 written
+9132 written
+9133 written
+9146 written
+9147 written
+9148 written
+9149 written
+9150 written
+9151 written
+9154 written
+9159 written
+9160 written
+9161 written
+9162 written
+9163 written
+9164 written
+9166 written
+9167 written
+9168 written
+9169 written
+9170 written
+9171 written
+9172 written
+9173 written
+9174 written
+9175 written
+9176 written
+9177 written
+9178 written
+9182 written
+9184 written
+9185 written
+9187 written
+9188 written
+9189 written
+9190 written
+9191 written
+9194 written
+9195 written
+9196 written
+9197 written
+9199 written
+9200 written
+9202 written
+9203 written
+9204 written
+9205 written
+9213 written
+9226 written
+9515 written
+9537 written
+9599 written
+9600 written
+9601 written
+9602 written
+9603 written
+9604 written
+9605 written
+9606 written
+9607 written
+9608 written
+9609 written
+9610 written
+9611 written
+9612 written
+9613 written
+9614 written
+9615 written
+9616 written
+9617 written
+9618 written
+9619 written
+9620 written
+9621 written
+9622 written
+9623 written
+9624 written
+9625 written
+9626 written
+9627 written
+9629 written
+9630 written
+9631 written
+9632 written
+9633 written
+9637 written
+9638 written
+9639 written
+9661 written
+9662 written
+9663 written
+9664 written
+9665 written
+9666 written
+9667 written
+9668 written
+9669 written
+9670 written
+9671 written
+9672 written
+9673 written
+9674 written
+9675 written
+9676 written
+9677 written
+9678 written
+9684 written
+9685 written
+9686 written
+9687 written
+9688 written
+9689 written
+9690 written
+9691 written
+9692 written
+9693 written
+9694 written
+9772 written
+9954 written
+9967 written
+9968 written
+9969 written
+9970 written
+9971 written
+9972 written
+9973 written
+9974 written
+9975 written
+9976 written
+9977 written
+9978 written
+9979 written
+9980 written
+9981 written
+9982 written
+9983 written
+9984 written
+9985 written
+9986 written
+9987 written
+9988 written
+10067 written
+10071 written
+10072 written
+10073 written
+10074 written
+10077 written
+10078 written
+10081 written
+10082 written
+10083 written
+10084 written
+10085 written
+10086 written
+10087 written
+10088 written
+10090 written
+10091 written
+10093 written
+10094 written
+10095 written
+10096 written
+10097 written
+10099 written
+10100 written
+10102 written
+10136 written
+10137 written
+10138 written
+10139 written
+10140 written
+10141 written
+10142 written
+10143 written
+11450 no source bundle
+11519 no source bundle
+12182 no source bundle
+14206 no source bundle
+16941 no source bundle
+16960 no source bundle
+17892 no source bundle
+18171 no source bundle
+19448 no source bundle
+19890 no source bundle
+19938 no source bundle
+20441 no source bundle
+20702 written
+20919 written
+== finished, 0 failures

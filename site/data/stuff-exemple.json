@@ -1,0 +1,96 @@
+{
+  "stuff": {
+    "id": 23596275,
+    "name": "Eau LvL 200 - Do Crit Eca Sacri",
+    "character_class": 6,
+    "character_level": 200,
+    "stuffCarac": {
+      "scroll_vi": 100, "scroll_sa": 100, "scroll_fo": 100, "scroll_in": 100, "scroll_ch": 100, "scroll_ag": 100,
+      "base_vi": 3, "base_sa": 0, "base_fo": 0, "base_in": 0, "base_ch": 398, "base_ag": 0
+    },
+    "stuffFmItem": {
+      "a1": { "pa": 1 }, "a2": { "dc": 8 }, "am": { "po": 1, "cc": 7 }, "ar": { "dc": 8 }, "bo": { "cc": 5 },
+      "br": { "dc": 8 }, "ca": { "dd": 1 }, "ce": { "pm": 1, "cc": 8 }, "ch": { "dd": 1 }
+    },
+    "stuffItem": {
+      "a1": 4713, "a2": 6742, "am": 2805, "ar": 6743, "bo": 4714, "br": 6744, "ca": 6990, "ce": 2806, "ch": 6988,
+      "d1": 1241, "d2": 236, "d3": 1040, "d4": 2829, "d5": 258, "d6": 6041, "fa": 2622, "mo": null
+    }
+  },
+  "items": [
+    { "id": 4713, "official": 22186, "name": "Convoitise de Misère", "level": 200, "category_name": "an", "cloth_id": 474, "effects": [
+      { "name": "vi", "type": "E", "min": 251, "max": 300 }, { "name": "ch", "type": "E", "min": 41, "max": 50 }, { "name": "ag", "type": "E", "min": 41, "max": 50 },
+      { "name": "sa", "type": "E", "min": 21, "max": 30 }, { "name": "cc", "type": "E", "min": 2, "max": 3 }, { "name": "def", "type": "E", "min": 7, "max": 10 },
+      { "name": "daf", "type": "E", "min": 7, "max": 10 }, { "name": "ta", "type": "E", "min": -10, "max": -10 }, { "name": "epa", "type": "E", "min": 7, "max": 10 },
+      { "name": "dc", "type": "E", "min": 7, "max": 10 }, { "name": "rap", "type": "E", "min": 7, "max": 10 } ] },
+    { "id": 6742, "official": 32234, "name": "Anneau de Culbutœuf", "level": 200, "category_name": "an", "cloth_id": 1045, "effects": [
+      { "name": "vi", "type": "E", "min": 201, "max": 250 }, { "name": "fo", "type": "E", "min": 41, "max": 50 }, { "name": "ch", "type": "E", "min": 41, "max": 50 },
+      { "name": "ag", "type": "E", "min": 41, "max": 50 }, { "name": "dnf", "type": "E", "min": 7, "max": 10 }, { "name": "dtf", "type": "E", "min": 7, "max": 10 },
+      { "name": "def", "type": "E", "min": 7, "max": 10 }, { "name": "daf", "type": "E", "min": 7, "max": 10 }, { "name": "pp", "type": "E", "min": 7, "max": 10 },
+      { "name": "dp", "type": "E", "min": 11, "max": 15 }, { "name": "rtp", "type": "E", "min": 5, "max": 8 } ] },
+    { "id": 2805, "official": 14094, "name": "Amulette du Strigide", "level": 200, "category_name": "am", "cloth_id": 274, "effects": [
+      { "name": "vi", "type": "E", "min": 351, "max": 400 }, { "name": "sa", "type": "E", "min": 31, "max": 40 }, { "name": "pu", "type": "E", "min": 51, "max": 70 },
+      { "name": "cc", "type": "E", "min": 4, "max": 6 }, { "name": "pa", "type": "E", "min": 1, "max": 1 }, { "name": "ta", "type": "E", "min": 11, "max": 15 },
+      { "name": "epa", "type": "E", "min": 4, "max": 6 }, { "name": "dc", "type": "E", "min": 16, "max": 25 }, { "name": "rc", "type": "E", "min": -16, "max": -20 },
+      { "name": "rtp", "type": "E", "min": 6, "max": 8 }, { "name": "rap", "type": "E", "min": 6, "max": 8 } ] },
+    { "id": 6743, "official": 32235, "name": "Arc de Culbutœuf", "level": 200, "category_name": "ar", "cloth_id": 1045, "effects": [
+      { "name": "dn", "type": "D", "min": 34, "max": 41 }, { "name": "ve", "type": "D", "min": 7, "max": 9 }, { "name": "va", "type": "D", "min": 7, "max": 9 },
+      { "name": "vi", "type": "E", "min": 351, "max": 400 }, { "name": "fo", "type": "E", "min": 51, "max": 70 }, { "name": "ch", "type": "E", "min": 51, "max": 70 },
+      { "name": "ag", "type": "E", "min": 51, "max": 70 }, { "name": "sa", "type": "E", "min": 21, "max": 30 }, { "name": "dnf", "type": "E", "min": 11, "max": 15 },
+      { "name": "dtf", "type": "E", "min": 11, "max": 15 }, { "name": "def", "type": "E", "min": 11, "max": 15 }, { "name": "daf", "type": "E", "min": 11, "max": 15 },
+      { "name": "pp", "type": "E", "min": 11, "max": 15 }, { "name": "dp", "type": "E", "min": 16, "max": 20 }, { "name": "rap", "type": "E", "min": 7, "max": 10 } ] },
+    { "id": 4714, "official": 22187, "name": "Solerets de Misère", "level": 200, "category_name": "bo", "cloth_id": 474, "effects": [
+      { "name": "vi", "type": "E", "min": 301, "max": 350 }, { "name": "sa", "type": "E", "min": 21, "max": 30 }, { "name": "pu", "type": "E", "min": 51, "max": 70 },
+      { "name": "cc", "type": "E", "min": 2, "max": 3 }, { "name": "pm", "type": "E", "min": 1, "max": 1 }, { "name": "po", "type": "E", "min": 1, "max": 1 },
+      { "name": "dtf", "type": "E", "min": 7, "max": 10 }, { "name": "dff", "type": "E", "min": 7, "max": 10 }, { "name": "def", "type": "E", "min": 7, "max": 10 },
+      { "name": "daf", "type": "E", "min": 7, "max": 10 }, { "name": "ta", "type": "E", "min": -15, "max": -15 }, { "name": "epm", "type": "E", "min": 7, "max": 10 },
+      { "name": "dc", "type": "E", "min": 7, "max": 10 }, { "name": "rep", "type": "E", "min": 7, "max": 10 } ] },
+    { "id": 6744, "official": 32236, "name": "Disque de Culbutœuf", "level": 200, "category_name": "br", "cloth_id": 1045, "effects": [
+      { "name": "vi", "type": "E", "min": 201, "max": 250 }, { "name": "fo", "type": "E", "min": 41, "max": 60 }, { "name": "ch", "type": "E", "min": 41, "max": 60 },
+      { "name": "ag", "type": "E", "min": 41, "max": 60 }, { "name": "sa", "type": "E", "min": 31, "max": 40 }, { "name": "po", "type": "E", "min": 1, "max": 1 },
+      { "name": "pp", "type": "E", "min": 11, "max": 15 }, { "name": "dp", "type": "E", "min": 16, "max": 25 }, { "name": "rtp", "type": "E", "min": 4, "max": 7 },
+      { "name": "rfp", "type": "E", "min": 9, "max": 12 } ] },
+    { "id": 6990, "official": 34332, "name": "Dorsale de Willorque", "level": 200, "category_name": "ca", "cloth_id": 1091, "effects": [
+      { "name": "vi", "type": "E", "min": 401, "max": 500 }, { "name": "ch", "type": "E", "min": 81, "max": 100 }, { "name": "sa", "type": "E", "min": 31, "max": 50 },
+      { "name": "cc", "type": "E", "min": 4, "max": 6 }, { "name": "def", "type": "E", "min": 7, "max": 10 }, { "name": "so", "type": "E", "min": 9, "max": 12 },
+      { "name": "pp", "type": "E", "min": 11, "max": 15 }, { "name": "ii", "type": "E", "min": -300, "max": -300 }, { "name": "ta", "type": "E", "min": 7, "max": 10 },
+      { "name": "epm", "type": "E", "min": -10, "max": -10 }, { "name": "dc", "type": "E", "min": 16, "max": 25 }, { "name": "rtp", "type": "E", "min": 5, "max": 7 },
+      { "name": "rep", "type": "E", "min": 7, "max": 10 } ] },
+    { "id": 2806, "official": 14095, "name": "Ceinture du Strigide", "level": 200, "category_name": "ce", "cloth_id": 274, "effects": [
+      { "name": "vi", "type": "E", "min": 301, "max": 350 }, { "name": "sa", "type": "E", "min": 31, "max": 50 }, { "name": "pu", "type": "E", "min": 41, "max": 60 },
+      { "name": "cc", "type": "E", "min": 5, "max": 7 }, { "name": "dnf", "type": "E", "min": 7, "max": 10 }, { "name": "dtf", "type": "E", "min": 7, "max": 10 },
+      { "name": "dff", "type": "E", "min": 7, "max": 10 }, { "name": "def", "type": "E", "min": 7, "max": 10 }, { "name": "daf", "type": "E", "min": 7, "max": 10 },
+      { "name": "so", "type": "E", "min": 5, "max": 7 }, { "name": "ii", "type": "E", "min": 301, "max": 400 }, { "name": "ta", "type": "E", "min": 7, "max": 10 },
+      { "name": "dc", "type": "E", "min": 11, "max": 15 }, { "name": "rc", "type": "E", "min": -16, "max": -25 }, { "name": "rnp", "type": "E", "min": 6, "max": 8 } ] },
+    { "id": 6988, "official": 34330, "name": "Visage de Mureine", "level": 200, "category_name": "ch", "cloth_id": 1091, "effects": [
+      { "name": "vi", "type": "E", "min": 401, "max": 500 }, { "name": "ch", "type": "E", "min": 61, "max": 80 }, { "name": "sa", "type": "E", "min": 31, "max": 50 },
+      { "name": "cc", "type": "E", "min": 3, "max": 5 }, { "name": "ic", "type": "E", "min": 1, "max": 1 }, { "name": "def", "type": "E", "min": 16, "max": 20 },
+      { "name": "pp", "type": "E", "min": 16, "max": 20 }, { "name": "ii", "type": "E", "min": -300, "max": -300 }, { "name": "ta", "type": "E", "min": 11, "max": 15 },
+      { "name": "fu", "type": "E", "min": -15, "max": -15 }, { "name": "dc", "type": "E", "min": 7, "max": 10 }, { "name": "rep", "type": "E", "min": 7, "max": 10 },
+      { "name": "rap", "type": "E", "min": 5, "max": 7 } ] },
+    { "id": 1241, "official": 7754, "name": "Dofus Ocre", "level": 160, "category_name": "do", "cloth_id": null, "effects": [ { "name": "pa", "type": "E", "min": 1, "max": 1 }, { "name": "sp", "type": "O", "min": 8394, "max": 1 }, { "name": "at", "type": "O", "min": 185, "max": 185 } ] },
+    { "id": 236, "official": 694, "name": "Dofus Pourpre", "level": 110, "category_name": "do", "cloth_id": null, "effects": [ { "name": "pu", "type": "E", "min": 80, "max": 80 }, { "name": "sp", "type": "O", "min": 8395, "max": 1 }, { "name": "at", "type": "O", "min": 186, "max": 186 } ] },
+    { "id": 1040, "official": 6980, "name": "Dofus Vulbis", "level": 180, "category_name": "do", "cloth_id": null, "effects": [ { "name": "pm", "type": "E", "min": 1, "max": 1 }, { "name": "sp", "type": "O", "min": 8396, "max": 1 } ] },
+    { "id": 2829, "official": 7043, "name": "Dofus des Glaces", "level": 180, "category_name": "do", "cloth_id": null, "effects": [
+      { "name": "dnf", "type": "E", "min": 25, "max": 25 }, { "name": "dtf", "type": "E", "min": 25, "max": 25 }, { "name": "dff", "type": "E", "min": 25, "max": 25 },
+      { "name": "def", "type": "E", "min": 25, "max": 25 }, { "name": "daf", "type": "E", "min": 25, "max": 25 } ] },
+    { "id": 258, "official": 739, "name": "Dofus Turquoise", "level": 160, "category_name": "do", "cloth_id": null, "effects": [ { "name": "cc", "type": "E", "min": 10, "max": 10 }, { "name": "sp", "type": "O", "min": 5952, "max": 1 }, { "name": "at", "type": "O", "min": 184, "max": 184 } ] },
+    { "id": 6041, "official": 29136, "name": "Dofus Sylvestre", "level": 180, "category_name": "do", "cloth_id": null, "effects": [ { "name": "po", "type": "E", "min": 2, "max": 2 }, { "name": "sp", "type": "O", "min": 28516, "max": 1 } ] },
+    { "id": 2622, "official": 13465, "name": "Sakochère", "level": 60, "category_name": "mt", "cloth_id": null, "effects": [ { "name": "pa", "type": "E", "min": 1, "max": 1 }, { "name": "dc", "type": "E", "min": 50, "max": 50 } ] }
+  ],
+  "cloths": [
+    { "id": 274, "name": "Panoplie du Strigide", "effects": [
+      { "name": "vi", "type": "E", "value": 100 }, { "name": "pu", "type": "E", "value": 50 }, { "name": "ta", "type": "E", "value": 15 },
+      { "name": "epa", "type": "E", "value": 10 }, { "name": "dc", "type": "E", "value": 20 } ] },
+    { "id": 474, "name": "Panoplie de Misère", "effects": [
+      { "name": "ch", "type": "E", "value": 20 }, { "name": "ag", "type": "E", "value": 20 }, { "name": "pu", "type": "E", "value": 30 }, { "name": "cc", "type": "E", "value": 5 },
+      { "name": "def", "type": "E", "value": 2 }, { "name": "daf", "type": "E", "value": 2 }, { "name": "epa", "type": "E", "value": 20 }, { "name": "epm", "type": "E", "value": 20 },
+      { "name": "dc", "type": "E", "value": 20 } ] },
+    { "id": 1045, "name": "Panoplie de Culbutœuf", "effects": [
+      { "name": "fo", "type": "E", "value": 50 }, { "name": "ch", "type": "E", "value": 50 }, { "name": "ag", "type": "E", "value": 50 }, { "name": "cc", "type": "E", "value": 18 },
+      { "name": "pa", "type": "E", "value": 1 }, { "name": "po", "type": "E", "value": 1 }, { "name": "dnf", "type": "E", "value": 15 }, { "name": "dtf", "type": "E", "value": 15 },
+      { "name": "def", "type": "E", "value": 15 }, { "name": "daf", "type": "E", "value": 15 }, { "name": "dp", "type": "E", "value": 30 } ] },
+    { "id": 1091, "name": "Panoplie du Gouffre", "effects": [
+      { "name": "ch", "type": "E", "value": 60 }, { "name": "cc", "type": "E", "value": 7 }, { "name": "ta", "type": "E", "value": 10 } ] }
+  ]
+}
